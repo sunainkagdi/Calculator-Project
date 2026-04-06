@@ -1,0 +1,14 @@
+d:\Projects\Calculator-master\Calculator-master\bin\Debug\net8.0-windows\Calculator.exe
+d:\Projects\Calculator-master\Calculator-master\bin\Debug\net8.0-windows\Calculator.deps.json
+d:\Projects\Calculator-master\Calculator-master\bin\Debug\net8.0-windows\Calculator.runtimeconfig.json
+d:\Projects\Calculator-master\Calculator-master\bin\Debug\net8.0-windows\Calculator.dll
+d:\Projects\Calculator-master\Calculator-master\bin\Debug\net8.0-windows\Calculator.pdb
+d:\Projects\Calculator-master\Calculator-master\obj\Debug\net8.0-windows\Calculator.GeneratedMSBuildEditorConfig.editorconfig
+d:\Projects\Calculator-master\Calculator-master\obj\Debug\net8.0-windows\Calculator.AssemblyInfoInputs.cache
+d:\Projects\Calculator-master\Calculator-master\obj\Debug\net8.0-windows\Calculator.AssemblyInfo.cs
+d:\Projects\Calculator-master\Calculator-master\obj\Debug\net8.0-windows\Calculator.csproj.CoreCompileInputs.cache
+d:\Projects\Calculator-master\Calculator-master\obj\Debug\net8.0-windows\Calculator.dll
+d:\Projects\Calculator-master\Calculator-master\obj\Debug\net8.0-windows\refint\Calculator.dll
+d:\Projects\Calculator-master\Calculator-master\obj\Debug\net8.0-windows\Calculator.pdb
+d:\Projects\Calculator-master\Calculator-master\obj\Debug\net8.0-windows\Calculator.genruntimeconfig.cache
+d:\Projects\Calculator-master\Calculator-master\obj\Debug\net8.0-windows\ref\Calculator.dll
